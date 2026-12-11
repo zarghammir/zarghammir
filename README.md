@@ -11,6 +11,7 @@ Me, my ideas, and an unreasonable number of AI agents
 
 ## Built for Fun
 
+- **[Financial Advisor MCP](https://github.com/zarghammir/financialadvisorsmcp)**: your clients' tax files inside Claude. A financial advisor asks in plain words and gets the page in the chat: what needs them today, a client's tax lines by year, the lines to check and the family tree. The demo is free and uses a made-up family. [Watch the 1-minute video](https://github.com/zarghammir/financialadvisorsmcp/blob/main/packages/wealflow-mcp/docs/video/financial-advisor-mcp-demo.mp4)
 - **[AI Radar](https://github.com/zarghammir/ai-radar)**: a morning brief plus a live radar of AI news, research and releases. You can host it yourself, and it needs no paid API. [Live demo](https://ai-radar-blue-delta.vercel.app)
 - **Handpan lessons website**: a website I built for a handpan teacher. Students book lessons, pay and follow their progress in their own dashboard. [medyhandpan.com](https://www.medyhandpan.com)
 - **[Open CMMS](https://github.com/zarghammir/open-cmms)**: a maintenance management system for facilities, built to the standards of a Canadian government tender. It works in English and French, works offline, and is tested for accessibility. [Live demo](https://workaxis-phi.vercel.app)
